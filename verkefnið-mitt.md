@@ -1,0 +1,1 @@
+verkið mitt fjallar um kosnigar sjónvarpi 2004
