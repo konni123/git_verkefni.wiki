@@ -1,1 +1,1 @@
-* [Verkefni 1](https://www.tinkercad.com/learn/overview/OAA3GFTIRXTO5NZ;collectionId=OY5L5E8IRXTI47Z)
+* [Verkefni 1](https://github.com/konni123/git_verkefni/blob/master/Docs/konni.md)
